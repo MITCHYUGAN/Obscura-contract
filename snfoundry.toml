@@ -1,3 +1,8 @@
+[sncast.default]
+account = "my_account"
+# url = "https://starknet-sepolia-rpc.publicnode.com"
+url = "https://api.zan.top/public/starknet-sepolia/rpc/v0_10"
+
 # Visit https://foundry-rs.github.io/starknet-foundry/appendix/snfoundry-toml.html
 # and https://foundry-rs.github.io/starknet-foundry/projects/configuration.html for more information
 
@@ -9,3 +14,8 @@
 # wait-params = { timeout = 300, retry-interval = 10 }     # Wait for submitted transaction parameters
 # block-explorer = "StarkScan"                             # Block explorer service used to display links to transaction details
 # show-explorer-links = true                               # Print links pointing to pages with transaction details in the chosen block explorer
+
+# [sncast.default]
+# account = "my_account"
+# network = "sepolia"
+# url = "https://starknet-sepolia-rpc.publicnode.com"
